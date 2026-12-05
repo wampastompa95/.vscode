@@ -1,0 +1,561 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+html{
+	width: 100%;
+	height: 100%;
+	background: url("img/waterfall.jpg");
+	background-repeat: no-repeat;
+	background-position: top;
+	background-size: cover;
+}
+header{
+	width: 100%;
+	height: 80px;
+	background-color: darkgreen;
+	display: inline-flex;
+}
+
+/*Title and Logo*/
+	.title{
+		min-width: 250px;
+		height: 60px;
+		color: white;
+		font-size: 28px;
+		border-radius: 30px;
+		position: relative;
+		top: 7px;
+		margin-left: 15px;
+		background-color: darkgreen;
+	}
+	.title-text{
+		bottom: 5px;
+		position: relative;
+
+	}
+	.left-foot{
+		position: relative;
+		top: 10px;
+		width: 30px;
+		height: 45px;
+		margin-left: 15px;
+		transform: rotate(345deg);
+	}
+	.right-foot{
+		position: relative;
+		top: 10px;
+		width: 30px;
+		height: 45px;
+		transform: rotate(15deg);
+	}
+
+/*Navigation Bar*/
+
+		.navbar{
+			width: 100%;
+			height: 100%;
+		}
+		.navbar ul{
+			position: relative;
+			width: 70%;
+			height: 80px;
+			float: right;
+			top: -10px;
+		}
+		.navbar ul li{
+			width: 20%;
+			height: 40px;
+			display: inline-flex;
+			border-radius: 50%;
+			align-items: center;
+			margin-right: 10px;
+			margin-top: 30px;
+			justify-content: center;
+			background-color: darkgreen;
+		}
+		.navbar ul li a{
+			justify-content: center;
+			border-radius: 50%;
+			width: 100%;
+			height: 100%;
+			text-align: center;
+			line-height: 40px;
+			color: white;
+			text-decoration: none;
+			border: 2px solid white;
+		}
+		.navbar ul li a:hover{
+			color: darkgreen;
+			background-color: white;
+		}
+/*Navigation Bar-1(Block Display)*/
+		.navbar-1{
+			width: 100%;
+			height: 100%;
+			top: 4px;
+			z-index: 1;
+			visibility: hidden;
+		}
+		.navbar-1 ul{
+			width: 300px;
+			height: 200px;
+			position: relative;
+			top: -4px;
+			left: 30px;
+			float: right;
+			list-style: none;
+		}
+		.navbar-1 ul li{
+			height: 25%;
+			border: 1px solid white
+		}
+		.navbar-1 ul li a{
+			position: absolute;
+			width: 100%;
+			height: 25%;
+			color: white;
+			text-decoration: none;
+			text-align: center;
+			line-height: 50px;
+			background-color: darkgreen;
+		}
+		.navbar-1 ul li a:hover{
+			background-color: white;
+			color: darkgreen;
+		}
+
+/*Hamburger Icon Design*/
+		.hamburger{
+			display: none;
+		}
+		.hamburger-icon{
+			position: absolute;
+			top: 10px;
+			left: 0px;
+			width: 30px;
+			height: 3px;
+			background-color: white;
+		}
+		.hamburger-icon-top{
+			position: absolute;
+			top: 0px;
+			left: 0px;
+			width: 30px;
+			height: 3px;
+			background-color: white;
+		}
+		.hamburger-icon-bottom{
+			position: absolute;
+			top: 20px;
+			left: 0px;
+			width: 30px;
+			height: 3px;
+			background-color: white;
+		}
+		.hamburger-design{
+			position: relative;
+			float: right;
+			top: -55px;
+			right: 30px;
+			margin-right: 0px;
+			width: 30px;
+			height: 25px; 
+			cursor: pointer;
+		}
+/*Hamburger Design Checked*/
+		.hamburger:checked ~ .navbar-1{
+			visibility: visible;
+			border-radius: 0px;
+			position: relative;
+		}
+		.hamburger:checked ~ .navbar{
+			visibility: hidden;
+		}
+
+/*Content Mods*/
+		.content{
+			position: absolute;
+			width: 100%;
+			height: 85%;
+		}
+		
+/*Min-Width and Max-Width Navbar Mods*/
+		@media (max-width: 850px) {
+			.navbar ul li{
+				visibility: hidden;
+			}
+			.hamburger-design{
+				visibility: visible;
+			}
+		}
+		@media (min-width: 850px){
+			.navbar-1 ul li{
+				visibility: hidden;
+			}
+			.hamburger-design{
+				visibility: hidden;
+			}
+		}
+/*Active List Styling*/
+		.navbar ul li a.active{
+			color: darkgreen;
+			background-color: white;
+			cursor: default;
+		}
+		.navbar-1 ul li a.active{
+			color: darkgreen;
+			background-color: white;
+			cursor: default;
+		}
+/*Index-Page-Link Mods*/
+		.index-link{
+			text-decoration: none;
+			color: white;
+		}
+/*Home Document Mods*/
+		.home-document{
+			display: flex;
+			position: relative;
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+			left: 20%;
+			width: 60%;
+			height: 100%;
+			background-color: darkgreen;
+			border-left: 2px solid white;
+			border-right: 2px solid white;
+			border-top: 2px solid white;
+			color: white;
+			overflow: hidden;
+			}
+		.home-document-title{
+			padding: 10px 20px;
+			font-size: 45px;
+			text-align: center;
+		}
+		.home-document-subtitle{
+			font-size: 25px;
+			padding: 30px 0px;
+		}
+		.home-document-paragraph{
+			padding: 0px 60px;
+			margin-top: 20px;
+		}
+/*Min and Max-Width Home Page*/
+		@media (max-width: 1200px) {
+			.home-document-title{
+				font-size: 35px;
+			}
+			.home-document-subtitle{
+				font-size: 20px;
+				padding: 40px 0px;
+			}
+			.home-document-paragraph{
+				font-size: 15px;
+			}
+		}
+		@media (max-width: 1000px) {
+			.home-document-title{
+				font-size: 30px;
+			}
+			.home-document-subtitle{
+				font-size: 16px;
+				padding: 30px 60px;
+				text-align: center;
+			}
+			.home-document-paragraph{
+				font-size: 15px;
+				padding: 0px 80px;
+
+			}
+		}
+		@media (max-width: 900px) {
+			.home-document-title{
+				font-size: 30px;
+			}
+			.home-document-subtitle{
+				font-size: 16px;
+				padding: 10px 60px;
+				text-align: center;
+			}
+			.home-document-paragraph{
+				font-size: 15px;
+				padding: 0px 40px;
+
+			}
+		}
+/*Location Document Mods*/
+		.location-document{
+			display: flex;
+			position: relative;
+			align-items: center;
+			justify-content: center;
+			left: 20%;
+			width: 60%;
+			height: 100%;
+			background-color: darkgreen;
+			border-left: 2px solid white;
+			border-right: 2px solid white;
+			border-top: 2px solid white;
+			color: white;
+		}
+		.shire-img{
+			display: flex;
+			top: 10px;
+			width: 90%;
+			border: 2px solid white;
+		}
+		.location-title{
+			margin-top: 70px;
+			font-size: 30px;
+			text-align: center;
+		}
+		.location-paragraph{
+			display: flex;
+			justify-content: center;
+			margin-top: 30px;
+			font-size: 20px;
+			width: 100%;
+			height: 20%;
+			text-align: center;
+			flex-direction: column;
+		}
+/*Location Left and Right Side Mods*/
+		.location-left-side{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			width: 40%;
+			height: 100%;
+		}
+		.location-right-side{
+			display: flex;
+			flex-direction: column;
+			position: relative;
+			float: left;
+			width: 60%;
+			height: 100%;
+		}
+/*Location Fake Link*/
+		.location-fake-link-content{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			flex-direction: column;
+			text-align: center;
+			width: 100%;
+			height: 10%;
+		}
+		.location-fake-link-container{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			width: 100%;
+		}
+		.location-fake-link:hover{
+			color: darkgreen;
+			background-color: white;
+			font-size: 18px;
+			border-radius: 50%;
+			border: 2px solid white;
+		}
+		.location-fake-link{
+			justify-content: center;
+			background-color: darkgreen;
+			color: white;
+			font-size: 18px;
+			padding: 10px 20px;
+			text-decoration: none;
+			border: 7px solid white;
+			border-radius: 50%;
+		}
+/*Min and Max-Width Location Page*/
+		@media (max-width: 1000px){
+			.location-fake-link{
+				font-size: 15px;
+				border-radius: 50%;
+				background-color: darkgreen;
+				color: white;
+				margin-top: 30%;
+			}
+			.location-left-side{
+				display: none;
+			}
+			.location-right-side{
+				width: 100%;
+				background-image: url("img/the_shire.jpg");
+				background-size: cover;
+				background-position: bottom right;
+				border: 2px solid white;
+			}
+			.location-paragraph, .location-fake-link-content{
+				text-align: center;
+				margin-top: 0px;
+				padding: 15px 0px;
+				color: white;
+				background-color: darkgreen;
+			}
+			.location-fake-link-content{
+				border-top: 2px solid white;
+				border-bottom: 2px solid white;
+			}
+			.location-title{
+				display: none;
+			}
+		}
+		@media (max-width: 950px) {
+			.location-fake-link{
+				margin-top: 180px;
+			}
+		}
+		@media (max-width: 800px) {
+			.location-fake-link{
+				margin-top: 200px;
+				font-size: 13px;
+			}
+		}
+		@media (max-width: 600px) {
+			.location-paragraph, .location-fake-link-content{
+				font-size: 90%;
+			}
+		}
+/*About Us Document Mods*/
+		.aboutus-document{
+			display: flex;
+			position: relative;
+			align-items: center;
+			justify-content: center;
+			left: 20%;
+			width: 60%;
+			height: 100%;
+			background-color: darkgreen;
+			border-left: 2px solid white;
+			border-right: 2px solid white;
+			border-top: 2px solid white;
+			color: white;
+			flex-direction: column;
+		}
+		.aboutus-document-title{
+			display: flex;
+			border-left: 8px solid white;
+			border-right: 8px solid white;
+			padding: 15px 30px;
+			font-size: 30px;
+		}
+		.aboutus-document-paragraph{
+			padding: 0px 40px;
+			margin-top: 20px;
+		}
+/*qandc Document Mods*/
+		.qandc-document{
+			display: flex;
+			position: relative;
+			align-items: center;
+			justify-content: center;
+			left: 20%;
+			width: 60%;
+			height: 100%;
+			background-color: darkgreen;
+			border-left: 2px solid white;
+			border-right: 2px solid white;
+			border-top: 2px solid white;
+			color: white;
+			flex-direction: column;
+		}
+		.qandc-title{
+			font-size: 30px;
+			border-left: 6px solid white;
+			border-right: 6px solid white;
+			padding: 15px 15px;
+			font-size: 30px;
+			margin-top: 30px;
+			margin-bottom: 10px;
+		}
+		.qandc-subtitle{
+			text-align: center;
+			padding: 10px 30px;
+			margin-bottom: 0px;
+		}
+		.qandc-firstandlast{
+			display: inline-flex;
+			gap: 10px;
+			width: 100%;
+			height: 30%;
+			align-items: center;
+			justify-content: center;
+		}
+		.qandc-inputs{
+			width: 100%;
+			height: 100%;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			margin-bottom: 0px;
+		}
+		.qandc-text-and-submit{
+			display: flex;
+			position: relative;
+			bottom: 10px;
+			flex-direction: column;
+			gap: 10px;
+			height: 60%;
+			align-items: center;
+			justify-content: center;
+		}
+		.submit-button{
+			width: 100px;
+			height: 30px;
+			border: 1px solid white;
+			background-color: darkgreen;
+			color: white;			
+		}
+		.submit-button:hover{
+			color: darkgreen;
+			background-color: white;
+			cursor: pointer;
+		}
+/*Min and Max-Width Q@C Mods*/
+		@media (max-width:1050px) {
+			.qandc-firstandlast{
+				flex-direction: column;
+			}
+			.first-name{
+				flex-direction: column;
+				position: relative;
+				top: 20px;
+			}
+		}
+		@media (max-width: 950px) {
+			.qandc-title{
+				font-size: 28px;
+			}
+			.qandc-subtitle{
+				font-size: 90%;
+			}
+		}
+		@media (max-width: 750px) {
+			.qandc-title{
+				font-size: 20px;
+				border-left: 3px solid white;
+				border-right: 3px solid white;
+			}
+			.qandc-inputs{
+				gap: 0px;
+			}
+		}
+		@media (max-width: 650px) {
+			.qandc-title{
+				position: relative;
+				top: 5px;
+			}
+			.qandc-subtitle{
+				position: relative;
+				top: 5px;
+			}
+			.qandc-text-and-submit{
+				position: relative;
+				bottom: 10px;
+			}
+		}

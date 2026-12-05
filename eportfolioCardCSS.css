@@ -1,0 +1,492 @@
+/* Page Background */
+    .pageBackground{
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        left:0;
+        right:0;
+        bottom: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-image: linear-gradient(purple, black, purple);
+    }
+
+/* Card Flip Animation */
+    .cardContainer{
+        border-radius: 0%;
+    }
+    .card{
+        width: 100%;
+        height: 100%;
+        position: relative;
+        transform-style: preserve-3d;
+        transition: transform 2.3s;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: default;
+    }
+    .cardContainer:hover .card{
+        transform: rotateY(180deg);
+        transition-duration: 2.3s;
+    }
+    .frontSide{
+        background-image: linear-gradient(45deg, black 68%, #58545F);
+        display: flex;
+        overflow: hidden;
+        transform: rotateY(180deg);
+    }
+    .backSide{
+        background-image: linear-gradient(45deg, black 68%, #58545F);
+        animation: fade-in 1.5s;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+        .eablogo{
+            width: 240px;
+            height: 120px;
+            animation: nameUp 2s;
+            margin-left: 50px;
+            margin-top: 95px;
+        }
+
+/* Card Dimensions */
+    .frontSide, .backSide, .cardContainer{
+        width: 470px;
+        height: 370px;
+    }
+    .frontSide, .backSide{
+        backface-visibility: hidden;
+        border-radius: 10%;
+        position: absolute;
+        box-shadow: 5px 5px 5px 0px gold;
+    }
+
+/* .side1Info Config. */
+    .side1Info{
+        color: white;
+        position: relative;
+        top: 95px;
+        left: 65px;
+        width: 60%;
+        height: 100%;
+    }
+        .side1Name{
+            font-size: 30px;
+            font-family: Poiret One;
+            /* animation: nameUp 3s; */
+            padding-left: 10px;
+            margin-top: -15px;
+            /* border: 2px solid green; */
+        }
+        .side1Profess{
+            font-size: 12px;
+            margin-bottom: 10px;
+            margin-left: 10px;
+            font-family: Poiret One;
+            /* animation: fade-in 5s; */
+            /* border: 2px solid blue; */
+        }
+        .blueviolet{
+            color: blueviolet;
+            /* animation: fade-in 6s; */
+            font-size: 20px;
+            transition: 0.9s;
+        }
+        .blueviolet:hover{
+            font-size: 25px;
+            transition: 0.9s;
+            margin-left: -20px;
+            cursor: grabbing;
+        }
+        .and{
+            /* animation: fade-in 6.5s; */
+        }
+        .orange{
+            color: orange;
+            font-size: 20px;
+            /* animation: fade-in 7s; */
+            transition: 0.9s;
+        }
+        .orange:hover{
+            color: #00FFCC;
+            transition: 0.9s;
+            cursor: crosshair;
+        }
+
+    /* side1 Imgs Config */
+    .contactLinks{
+        /* border: 2px solid green; */
+        position: absolute;
+        top: -60px;
+        left: -5px;
+    }
+    .side1Imgs{
+        width: 35px;
+        height: 35px;
+        top: -10px;
+        left: 6px;
+        position: relative;
+        /* animation: fade-in-down 4s; */
+        margin-inline: 3px;
+        /* border: 2px solid blue; */
+    }
+    .cursorHoverBoxes{
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        color: black;
+    }
+        #hoverBox{
+            position: absolute;
+            visibility: hidden;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .facebookBox, .instagramBox, .gmailBox, .yahooBox{
+            margin-top: -11px;
+        }
+        .facebookBox{
+            background-color: rgb(24, 119, 242);
+            color: white;
+            padding: 1px;
+            padding-inline: 3px;
+            border-radius: 2%;
+            margin-left: 10px;
+        }
+        .instagramBox{
+            background-image: linear-gradient(90deg, rgb(252, 175, 69), rgb(193, 53, 132));
+            color: white;
+            padding: 1px;
+            padding-inline: 3px;
+            margin-left: 15px;
+        }
+        .gmailBox{
+            background-color: rgb(178, 49, 33);
+            color: white;
+            padding: 1px;
+            padding-inline: 3px;
+            margin-left: 50px;
+        }
+        .yahooBox{
+            background-color: rgb(65, 0, 147);
+            color: white;
+            padding: 1px;
+            padding-inline: 3px;
+            margin-left: 52px;
+        }
+    #fb_config{
+    }
+    #ig_config{
+        width: 37px;
+        height: 35px;
+    }
+    #gm_config{
+        width: 40px;
+        height: 30px;
+        left: 5px;
+        top: -12px;
+    }
+    #fb_config, #gm_config{
+        padding-inline: 5px;
+    }
+    #ym_config{
+        padding-inline: 8px;
+        left: -5px
+    }
+
+    /* side1Imgs Hover Timing */
+    #fb_config, #ig_config, #gm_config, #ym_config{
+        transition: 0.3s;
+        cursor: pointer;
+    }
+
+    /* side1Imgs Hover Effects */
+    #fb_config:hover{
+        transform: scale(1.2);
+        transition: 0.3s;
+    }
+    #fb_config:hover + .facebookBox{
+        visibility: visible;
+        opacity: 1;
+    }
+     #ig_config:hover{
+        transform: scale(1.2);
+        transition: 0.3s;
+    }
+    #ig_config:hover + .instagramBox{
+        visibility: visible;
+        opacity: 1;
+    }
+     #gm_config:hover{
+        transform: scale(1.2);
+        transition: 0.3s;
+    }
+    #gm_config:hover + .gmailBox{
+        visibility: visible;
+        opacity: 1;
+    }
+     #ym_config:hover{
+        transform: scale(1.2);
+        transition: 0.3s;
+    }
+    #ym_config:hover + .yahooBox{
+        visibility: visible;
+        opacity: 1;
+    }
+
+    /* side1Files Configs. */
+    .side1Files{
+        width: 310px;
+        height: 180px;
+        /* background-color: red; */
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+/* Fade-In animations for Card */
+
+    @keyframes fade-in{
+            0% {opacity: 0}
+            50% {opacity: 0}
+            100% {opacity: 1}
+        }
+    @keyframes fade-in-down{
+        0% {opacity: 0; transform:translateY(-50px)}
+        50% {opacity: 0; transform:translateY(-50px)}
+        100% {opacity: 1; transform:translateY(0px)}
+        }
+    @keyframes fade-in-up{
+        0% {opacity: 0; transform:translateY(50px)}
+        80% {opacity: 0; transform:translateY(50px)}
+        100% {opacity: 1; transform:translateY(0px)}
+        }
+    @keyframes fade-in-slower{
+        from{
+            opacity: 0;
+            transform: translateX(28px)
+        }
+        to{
+            opacity: 1;
+            transform: translateX(0px);
+        }
+        }
+    @keyframes nameUp{
+        0%{opacity:0; transform: translateY(40px);}
+        50%{opacity:0; transform: translateY(20px);}
+        100%{opacity:1; transform: translateY(0px);}
+        
+    }
+    
+
+/* Front Side Config. */
+    .evanImage{
+        width: 31.5%;
+        height: 70%;
+        animation: fade-in-slower 3s;
+        margin-top: 20px;
+        margin-left: 10px;
+        /* border: 2px solid red; */
+    }
+    img{
+        width: 155%;
+        height: 170%;
+        position: relative;
+        left: -25px;
+        top: -55px;
+        /* border: 2px solid blue; */
+    }
+
+/* Folders Code */
+
+.container{
+    width: 230px;
+    height: 140px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* background-color: blue; */
+    transition: 0.7s;
+    left: -35px;
+    top: -6px;
+    position: relative;
+}
+
+#box1, #box2, #box3, #box4{
+    width: 80%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* border: 2px solid red; */
+}
+
+#box3, #box4{
+    padding-top: 14px;
+}
+
+.folder1{
+    /* animation: fade-in-up 5.5s; */
+}
+.folder2{
+    /* animation: fade-in-up 5.7s; */
+}
+.folder3{
+    /* animation: fade-in-up 5.9s; */
+}
+.folder4{
+    /* animation: fade-in-up 6.1s; */
+}
+.folderDecor{
+    text-decoration: none;
+}
+
+/* folderContainer and frontFlap Configs. */
+.folderContainer{
+    width: 100px;
+    height: 60px;
+    /* border: 2px solid green; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.folderContainer:hover .frontFlap{
+    transform: rotateX(60deg);
+    transition: 1.2s;
+    top: -77px;
+}
+.folderContainer:hover .frontFlap1{
+    transform: rotateX(60deg);
+    transition: 1.2s;
+    top: -77px;
+}
+.folderContainer:hover .frontFlap2{
+    transform: rotateX(60deg);
+    transition: 1.2s;
+    top: -77px;
+}
+.folderContainer:hover .frontFlap3{
+    transform: rotateX(60deg);
+    transition: 1.2s;
+    top: -77px;
+}
+
+
+/* Folder Configs. */
+.backFlap, .backFlap1, .backFlap2, .backFlap3{
+    width: 90px;
+    height: 60px;
+    border-radius: 5%;
+    background-color: #6C5C4D;
+}
+.stickOut, .stickOut1, .stickOut2, .stickOut3{
+    width: 60px;
+    height: 30px;
+    border-radius: 10%;
+    top: -10px;
+    position: relative;
+    background-color: #6C5C4D;
+    clip-path: polygon(0% 0%, 60% 0%, 100% 100%, 0% 100%);
+}
+.frontFlap, .frontFlap1, .frontFlap2, .frontFlap3{
+    width: 100%;
+    height: 100%;
+    border-radius: 5%;
+    transform: rotateX(30deg);
+    border-top: 2px solid white;
+    border-right: 1px solid white;
+    border-left: 1px solid white;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: -90px;
+    transition: 1.2s;
+    color: black;
+    font-size: 15px;
+    font-family: Poiret One;
+    text-align: center;
+    /* display: none; */
+}
+.fileLabel, .fileLabel1, .fileLabel2, .fileLabel3{
+    position: relative;
+    top: -39px;
+    left: 5px;
+    color: black;
+    font-size: 5px;
+}
+.paper, .paper1, .paper2, .paper3{
+    width: 86px;
+    height: 55px;
+    position: relative;
+    top: -33px;
+    left: 2px;
+    background-color: rgb(188, 188, 188);
+}
+
+/* Folder Color */
+.backFlap, .stickOut, .frontFlap{
+    background-color: #ED7855
+}
+.backFlap1, .stickOut1, .frontFlap1{
+    background-color: #AC6D71
+}
+.backFlap2, .stickOut2, .frontFlap2{
+    background-color: bisque
+}
+.backFlap3, .stickOut3, .frontFlap3{
+    background-color: #B97836
+}
+
+/* Folder Screenshots */
+.resumeScreenshot{
+    width: 86px;
+    height: 45px;
+    position: relative;
+    top: 0px;
+    left: 0px;
+}
+.designScreenshot{
+    width: 86px;
+    height: 45px;
+    position: relative;
+    top: 0px;
+    left: 0px;
+}
+.betaWebsiteSelect{
+    width: 86px;
+    height: 45px;
+    position: relative;
+    top: 0px;
+    left: 0px;
+}
+.bioPageScreenshot{
+    width: 86px;
+    height: 45px;
+    position: relative;
+    top: 0px;
+    left: 0px;
+}
+/* Card Dimensions when Window is Stretched */
+@media (width > 740px){
+    .backSide, .frontSide{width: 650px; height: 450px; border-radius: 13%;}
+    .evanImage{width: 200px; height: 350px; padding-left: 15px; margin-top: 0px;}
+    .side1Info{padding-left: 50px; padding-top: 20px}
+    .side1Name{font-size: 40px;}
+    .side1Profess{font-size: 15px; padding-top: 10px;}
+    .blueviolet, .orange{font-size: 30px}
+    .blueviolet:hover{font-size: 35px}
+    .side1Imgs{padding-top: 22px; width: 40px; height: 40px}
+    .side1Files{padding-top: 10px}
+    .contactLinks{margin-left: 50px}
+    #ig_config{width: 40px; height: 40px}
+    #gm_config{width: 45px; height: 35px; margin-top: -15px}
+    .eablogo{width: 300px; height: 160px; margin-top: 95px; margin-left: 75px;}
+    .gmailBox{margin-left: 70px}
+    .yahooBox{margin-left: 70px}
+    }

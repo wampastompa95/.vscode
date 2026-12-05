@@ -1,0 +1,50 @@
+html, body{
+	margin: 0;
+	padding: 0;
+}
+
+.elegant_window_fullscreen{
+	width: 100%;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.elegant_window_portrait{
+	width: 400px;
+	height: 300px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border: 2px solid red;
+}
+.elegant_window{
+	width: 250px;
+	aspect-ratio: 1;
+	background: linear-gradient(rgba(220, 220, 220, 1.0), rgba(190, 30, 0, 1.0));
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border: 15px solid black;
+}
+.stable{
+	width: 30px;
+	aspect-ratio: 1;
+	border-radius: 40%;
+	position: absolute;
+}
+.horizontal{
+	width: 260px;
+	height: 20px;
+	position: absolute;
+}
+.vertical{
+	width: 260px;
+	height: 20px;
+	position: absolute;
+	transform: rotate(90deg);
+}
+.stable, .horizontal, .vertical{
+	background-color: black;
+}

@@ -1,0 +1,542 @@
+/*Basic Adjustments*/
+		*{
+			margin: 0;
+			padding: 0;
+		}
+
+		html, body{
+			width: 100%;
+			height: 100%;
+			background-image: url("img/milky_way.jpg");
+			background-size: cover;
+			background-repeat: no-repeat;
+			background-position: center;
+		}
+		nav{
+			position: absolute;
+			width: 100%;
+			justify-content: center;
+			top: 15%;
+			transform: scale(1, 0);
+			transition: transform 400ms ease-in-out;
+		}
+		nav ul{
+			top: 25%;
+		}
+		nav ul li{
+			font-size: 30px;
+			margin-right: 15px;
+			list-style: none;
+			width: 100%;
+			height: 40px;
+			color: white;
+			border-top: 1px solid white;
+			border-bottom: 1px solid white;
+		}
+		nav a{
+			position: relative;
+			top: 7px;
+			opacity: 0;
+			transition: opacity 200ms ease-in-out;
+			text-decoration: none;
+		}
+
+		h1, a{
+			color: white;
+		}
+		h1{
+			float: center;
+			padding: 0px 0px;
+			background-color: rgba(0, 0, 0, 0.9);
+			font-size: 35px;
+		}
+		
+		p{
+			color: white;
+			text-indent: 30px;
+		}
+		text{
+			color: white;
+			font-size: 20px;
+		}
+
+
+/*(.planet-title) for Dropdown Page*/
+		.planet-title{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			background-color: transparent;
+			top: 7px;
+			opacity: 0;
+			transition: opacity 500ms ease-in-out;
+			cursor: pointer;
+		}
+/*Navigation Background Colors*/
+
+		.merc{
+			background: linear-gradient(90deg, black 40%, blue, gold);;
+		}
+		.ven{
+			background: linear-gradient(90deg, black 35%, brown, darkorange);
+		}
+		.earth{
+			background: linear-gradient(90deg, black 45%, blue, green, gold);
+		}
+		.mars{
+			background: linear-gradient(90deg, black 40%, orange);
+		}
+		.jupiter{
+			background: linear-gradient(90deg, black 40%, brown, orange);	
+		}
+		.saturn{
+			background: linear-gradient(90deg, black 45%, grey, tan, white);
+		}
+		.uranus{
+			background: linear-gradient(90deg, black 60%, grey, lightblue);
+		}
+		.neptune{
+			background: linear-gradient(90deg, black 45%, blue, darkblue);
+		}
+		.pluto{
+			background: linear-gradient(90deg, black 40%, maroon, tan, brown);
+		}
+
+
+
+/*nav-toggle-drop checked transform*/
+		.nav-toggle-drop:checked ~ nav{
+			transform: scale(1, 1);
+			transition: transform 400ms ease-in-out;
+			transform-origin: center;
+		}
+		.nav-toggle-drop:checked ~ nav .planet-title{
+			opacity: 1;
+			transition: opacity 1200ms ease-in-out;
+		}
+/*(nav-toggle-label span) & (explore-button)*/
+		.nav-toggle-label{
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			position: absolute;
+			width: 100%;
+			height: 100%;
+			}
+		.explore-button{
+			position: absolute;
+			font-size: 30px;
+			color: white;
+			background-color: rgba(0, 0, 100, 0.5);
+			padding: 10px 20px;
+			border-radius: 50px;
+			border: 3px solid rgba(0, 0, 100, 1);
+		}
+		.explore-button:hover{
+			background-color: rgba(0, 0, 100, 1);
+			cursor: pointer;
+		}
+
+
+/*nav-toggle-drop checkbox*/
+		.nav-toggle-drop{
+			display: none;
+		}
+/*Page Toggles Checkboxes*/
+	/*Mercury Toggle*/
+		.merc-toggle{
+			display: none;
+		}
+		.merc-toggle:checked ~ .merc-page{
+			transform: scale(1, 1);
+			transition: transform 500ms ease-in-out;
+		}
+	/*Venus Toggle*/
+		.ven-toggle{
+			display: none;
+		}
+		.ven-toggle:checked ~ .ven-page{
+			transform: scale(1, 1);
+			transition: transform 500ms ease-in-out;
+		}
+	/*Earth Toggle*/
+		.earth-toggle{
+			display: none;
+		}
+		.earth-toggle:checked ~ .earth-page{
+			transform: scale(1, 1);
+			transition: transform 500ms ease-in-out;
+		}
+	/*Mars Toggle*/
+		.mars-toggle{
+			display: none;
+		}
+		.mars-toggle:checked ~ .mars-page{
+			transform: scale(1, 1);
+			transition: transform 500ms ease-in-out;
+		}
+	/*Jupiter Toggle*/
+		.jupiter-toggle{
+			display: none;
+		}
+		.jupiter-toggle:checked ~ .jupiter-page{
+			transform: scale(1, 1);
+			transition: transform 500ms ease-in-out;
+		}
+	/*Saturn Toggle*/
+		.saturn-toggle{
+			display: none;
+		}
+		.saturn-toggle:checked ~ .saturn-page{
+			transform: scale(1, 1);
+			transition: transform 500ms ease-in-out;
+		}
+	/*Uranus Toggle*/
+		.uranus-toggle{
+			display: none;
+		}
+		.uranus-toggle:checked ~ .uranus-page{
+			transform: scale(1, 1);
+			transition: transform 500ms ease-in-out;
+		}
+	/*Neptune Toggle*/
+		.neptune-toggle{
+			display: none;
+		}
+		.neptune-toggle:checked ~ .neptune-page{
+			transform: scale(1, 1);
+			transition: transform 500ms ease-in-out;
+		}
+	/*Pluto Toggle*/
+		.pluto-toggle{
+			display: none;
+		}
+		.pluto-toggle:checked ~ .pluto-page{
+			transform: scale(1, 1);
+			transition: transform 500ms ease-in-out;
+		}
+
+
+/*Planet Pages*/
+		.merc-page{
+			position: absolute;
+			width: 100%;
+			height: 100%;
+			background: linear-gradient(90deg, black 40%, blue, gold);
+			transform: scale(0, 1);
+			transition: transform 500ms ease-in-out;
+		}
+		.ven-page{
+			position: absolute;
+			width: 100%;
+			height: 100%;
+			background: linear-gradient(90deg, black 35%, brown, darkorange);
+			transform: scale(0, 1);
+			transition: transform 500ms ease-in-out;
+		}
+		.earth-page{
+			display: flex;
+			align-items: center;
+			position: absolute;
+			width: 100%;
+			height: 100%;
+			background: linear-gradient(90deg, black 45%, blue, green, gold);
+			transform: scale(0, 1);
+			transition: transform 500ms ease-in-out;
+		}
+		.mars-page{
+			position: absolute;
+			margin: auto;
+			width: 100%;
+			height: 100%;
+			background: linear-gradient(90deg, black 40%, orange);
+			transform: scale(0, 1);
+			transition: transform 500ms ease-in-out;
+		}
+		.jupiter-page{
+			position: absolute;
+			width: 100%;
+			height: 100%;
+			background: linear-gradient(90deg, black 40%, brown, orange);	
+			transform: scale(0, 1);
+			transition: transform 500ms ease-in-out;
+		}
+		.saturn-page{
+			position: absolute;
+			margin: auto;
+			width: 100%;
+			height: 100%;
+			background: linear-gradient(90deg, black 45%, grey, tan, white);
+			transform: scale(0, 1);
+			transition: transform 500ms ease-in-out;
+		}
+		.uranus-page{
+			position: absolute;
+			margin: auto;
+			width: 100%;
+			height: 100%;
+			background: linear-gradient(90deg, black 60%, grey, lightblue);
+			transform: scale(0, 1);
+			transition: transform 500ms ease-in-out;
+		}
+		.neptune-page{
+			position: absolute;
+			margin: auto;
+			width: 100%;
+			height: 100%;
+			background: linear-gradient(90deg, black 45%, blue, darkblue);
+			transform: scale(0, 1);
+			transition: transform 500ms ease-in-out;
+		}
+		.pluto-page{
+			position: absolute;
+			margin: auto;
+			width: 100%;
+			height: 100%;
+			background: linear-gradient(90deg, black 60%, pink, blue);
+			transform: scale(0, 1);
+			transition: transform 500ms ease-in-out;
+		}
+
+
+/*Mercury Planet Left Side*/
+		.merc-left{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			width: 50%;
+			height: 100%;
+			background-color: transparent;
+			float: left;
+		}
+		.merc-size{
+			width: 70%;
+		}
+/*Venus Planet Left Side*/
+		.ven-left{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			position: absolute;
+			width: 50%;
+			height: 100%;
+			background-color: transparent;
+			float: left;
+		}
+		.ven-size{
+			width: 65%;
+		}
+/*Earth Planet Left Side*/
+		.earth-left{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			position: absolute;
+			width: 50%;
+			height: 100%;
+			background-color: transparent;
+			float: left;
+		}
+		.earth-size{
+			width: 65%;
+		}
+/*Mars Planet Left Side*/
+		.mars-left{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			width: 50%;
+			height: 100%;
+			background-color: transparent;
+			float: left;
+		}
+		.mars-size{
+			width: 65%;
+		}
+/*Jupiter Planet Left Side*/
+		.jupiter-left{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			width: 50%;
+			height: 100%;
+			background-color: transparent;
+			float: left;
+		}
+		.jupiter-size{
+			width: 85%;
+		}
+/*Saturn Planet Left Side*/
+		.saturn-left{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			width: 50%;
+			height: 100%;
+			background-color: transparent;
+			float: left;
+		}
+		.saturn-size{
+			width: 90%;
+		}
+/*Uranus Planet Left Side*/
+		.uranus-left{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			width: 50%;
+			height: 100%;
+			background-color: transparent;
+			float: left;
+		}
+		.uranus-size{
+			width: 85%;
+		}
+/*Neptune Planet Left Side*/
+		.neptune-left{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			width: 50%;
+			height: 100%;
+			background-color: transparent;
+			float: left;
+		}
+		.neptune-size{
+			width: 65%;
+			
+		}
+/*Pluto Planet Left Side*/
+		.pluto-left{
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			width: 50%;
+			height: 100%;
+			background-color: transparent;
+			float: left;
+		}
+		.pluto-size{
+			width: 70%;
+			}
+
+
+/*(.planet-content)*/
+	.planet-content{
+		margin-left: 50%;
+		width: 50%;
+		height: 100%;
+		background-color: transparent;
+		}
+/*hor-align-content*/
+	.hor-align-content{
+		display: block;
+		justify-content: center;
+		width: 100%;
+		height: 80%;
+	}
+
+
+/*(.decorate, .dot, .line)*/
+	.decorate, .decorate1{
+		display: flex;
+		width: 100%;
+		height: 10%;
+	}
+	.dot, .dot1{
+		width: 4px;
+		height: 4px;
+		background-color: white;
+		border-radius: 5px;
+	}
+	.line, .line1{
+		width: 85%;
+		height: 4px;
+		background-color: white;
+		border-radius: 5px;
+	}
+	.dot, .line, .dot1, .line1{
+		margin: auto;
+	}
+/*(.title-enlarge*/
+	.title-enlarge{
+		display: flex;
+		justify-content: center;
+		color: white;
+		width: 100%;
+		bottom: 5px;
+		font-size: 50px;
+		float: left;
+		padding: 0 0 20px 0;
+	}
+/*.paragraphs*/
+	.paragraphs{
+		position: relative;
+		width: 100%;
+		height: 80%;
+		font-size: 90%;
+		margin-bottom: 50px;
+		border: 1px solid white;
+		overflow: scroll;
+	}
+
+
+
+/*(.prev-button)*/
+	.prev-button{
+		position: absolute;
+		border: 2px solid rgba(0, 0, 100, 1);
+		padding: 10px 5px 18px 5px;
+		left: 37px;
+		top: 20px;
+		width: 70px;
+		height: 20px;
+		border-radius: 50px;
+	}
+	.prev-button:hover{
+		background-color: rgba(0, 0, 100, 1);
+		cursor: pointer;
+	}
+/*Previous Button Design*/
+	.horizon-line{
+		position: relative;
+		content: '';
+		width: 17px;
+		height: 3px;
+		top: 12px;
+		background-color: white;
+	}
+	.point-top{
+		position: relative;
+		content: '';
+		width: 13px;
+		height: 3px;
+		background-color: white;
+		transform: rotate(135deg);
+		top: 5px;
+		right: 3px;
+	}
+	.point-bottom{
+		position: relative;
+		content: '';
+		width: 13px;
+		height: 3px;
+		background-color: white;
+		transform: rotate(45deg);
+		top: 10px;
+		right: 3px;
+	}
+	.horizon-line, .point-top, .point-bottom{
+		border-radius: 20px;
+		cursor: pointer;
+		left: 2px;
+	}
+/*Previous Button Text*/
+	.prev-text{
+		position: absolute;
+		left: 30px;
+		top: 12px;
+	}
+	.prev-text:hover{
+		cursor: pointer;
+	}

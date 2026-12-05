@@ -1,0 +1,46 @@
+html, body{
+	margin: 0;
+	padding: 0;
+}
+.heart{
+	width: 100%;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.heart-frame{
+	width: 400px;
+	height: 300px;
+	border: 2px solid red;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.leftside{
+	position: relative;
+	transform: rotate(45deg);
+	width: 180px;
+	height: 110px;
+	margin-right: 50px;
+	background-color: red;
+	border-radius: 45% 0 0 45%;
+}
+.rightside{
+	position: absolute;
+	width: 180px;
+	height: 110px;
+	transform: rotate(135deg);
+	margin-left: 50px;
+	background-color: red;
+	border-radius: 45% 0 0 45%;
+}
+.centline{
+	position: absolute;
+	width: 1px;
+	height: 100vh;
+	border: 1px solid black;
+	display: none;
+}

@@ -1,0 +1,86 @@
+html, body{
+	margin: 0;
+	padding: 0;
+}
+.sunset_horizon_fullscreen{
+	width: 100%;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.sunset_horizon_portrait{
+	width: 400px;
+	height: 300px;
+	border: 2px solid lightskyblue;
+	background-color: darkblue;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.sunset_horizon{
+	width: 100%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.sun{
+	width: 250px;
+	aspect-ratio: 1;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-bottom: 50px;
+	filter: blur(2px);
+}
+/*.line{
+	width: 170px;
+	height: 2px;
+	position: absolute;
+	background-color: blue;
+	border-radius: 25%;
+}*/
+.line10to4{
+	transform: rotate(30deg);
+}
+.line11to5{
+	transform: rotate(60deg);
+}
+.line10to4, .line11to5, .line1to7, .line2to8{
+	width: 150px;
+}
+.line12to6{
+	transform: rotate(90deg);
+}
+.line1to7{
+	transform: rotate(120deg);
+}
+.line2to8{
+	transform: rotate(150deg);
+}
+.sun_cover{
+	width: 110px;
+	aspect-ratio: 1;
+	background-color: darkblue;
+	border-radius: 50%;
+	position: absolute;
+}
+.sun_circle{
+	width: 90px;
+	aspect-ratio: 1;
+	background-color: yellow;
+	border-radius: 50%;
+	position: absolute;
+}
+.ocean{
+	width: 400px;
+	height: 30%;
+	margin-top: 135px;
+	background: linear-gradient(90deg, rgba(0, 0, 245, 1.0), rgba(245, 237, 12, 1.0), rgba(0, 0, 245, 1.0));
+	position: absolute;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}

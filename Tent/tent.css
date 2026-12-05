@@ -1,0 +1,64 @@
+html, body{
+	margin: 0;
+	padding: 0;
+}
+.tent_fullscreen{
+	width: 100%;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.tent_portrait{
+	width: 400px;
+	height: 300px;
+	position: absolute;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border: 3px solid goldenrod;
+}
+.tent{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: absolute;
+}
+.head{
+	width: 0px;
+	position: absolute;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-top: 40px solid brown;
+	border-left: 20px solid transparent;
+	border-right: 20px solid transparent;
+	bottom: 50px;
+}
+.empty_head{
+	width: 0px;
+	position: absolute;
+	border-top: 40px solid white;
+	border-left: 20px solid transparent;
+	border-right: 20px solid transparent;
+	bottom: 12px;
+}
+.body{
+	width: 0;
+	position: absolute;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-left: 70px solid transparent;
+	border-right: 70px solid transparent;
+	border-bottom: 130px solid darkgoldenrod;
+	top: -63px;
+}
+.door{
+	width: 0;
+	position: absolute;
+	border-left: 20px solid transparent;
+	border-right: 20px solid transparent;
+	border-bottom: 45px solid yellow;
+	top: 85px;
+}

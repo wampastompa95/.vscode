@@ -1,0 +1,125 @@
+html, body{
+	margin: 0;
+	padding: 0;
+}
+
+.rough_sun_fullscreen{
+	width: 100%;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.rough_sun_portrait{
+	width: 400px;
+	height: 300px;
+	border: 2px solid goldenrod;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.rough_sun{
+	width: 190px;
+	aspect-ratio: 1;
+	border-radius: 50%;
+	border: 5px solid goldenrod;
+	background-color: yellow;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.spike{
+	position: absolute;
+	border: 18px solid transparent;
+}
+.spike9{
+	width: 0px;
+	aspect-ratio: 1;
+	margin-right: 232px;
+}
+.spike10{
+	width: 0px;
+	aspect-ratio: 1;
+	margin-right: 201px;
+	margin-bottom: 116px;
+	transform: rotate(30deg);
+}
+.spike11{
+	width: 0px;
+	aspect-ratio: 1;
+	margin-right: 118px;
+	margin-bottom: 200px;
+	transform: rotate(60deg);
+}
+.spike9, .spike10, .spike11{
+	border-right: 22px solid goldenrod;
+}
+.spike12{
+	width: 0px;
+	aspect-ratio: 1;
+	border-bottom: 20px solid red;
+	margin-bottom: 231px;
+}
+.spike1{
+	width: 0px;
+	aspect-ratio: 1;
+	border-bottom: 20px solid red;
+	margin-bottom: 200px;
+	margin-left: 118px;
+	transform: rotate(30deg);
+}
+.spike2{
+	width: 0px;
+	aspect-ratio: 1;
+	border-bottom: 20px solid red;
+	margin-bottom: 116px;
+	margin-left: 201px;
+	transform: rotate(60deg);
+}
+.spike12, .spike1, .spike2{
+	border-bottom: 22px solid goldenrod;
+}
+.spike3{
+	width: 0px;
+	aspect-ratio: 1;
+	margin-left: 232px;
+}
+.spike4{
+	width: 0px;
+	aspect-ratio: 1;
+	margin-top: 116px;
+	margin-left: 201px;
+	transform: rotate(30deg);
+}
+.spike5{
+	width: 0px;
+	aspect-ratio: 1;
+	margin-top: 200px;
+	margin-left: 118px;
+	transform: rotate(60deg);
+}
+.spike3, .spike4, .spike5{
+	border-left: 22px solid goldenrod;
+}
+.spike6{
+	width: 0px;
+	aspect-ratio: 1;
+	margin-top: 231px;
+}
+.spike7{
+	width: 0px;
+	aspect-ratio: 1;
+	margin-right: 118px;
+	margin-top: 200px;
+	transform: rotate(30deg);
+}
+.spike8{
+	width: 0px;
+	aspect-ratio: 1;
+	margin-right: 201px;
+	margin-top: 116px;
+	transform: rotate(60deg);
+}
+.spike6, .spike7, .spike8{
+	border-top: 22px solid goldenrod;
+}

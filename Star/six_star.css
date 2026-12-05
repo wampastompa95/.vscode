@@ -1,0 +1,39 @@
+html, body{
+	margin: 0;
+	padding: 0;
+}
+.six_star_fullscreen{
+	width: 100%;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.six_star_portrait{
+	width: 400px;
+	height: 300px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border: 2px solid blue;
+}
+.six_star{
+	position: absolute;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.triangle-1, .triangle-2{
+	width: 0px;
+	position: absolute;
+	border-left: 80px solid transparent;
+	border-bottom: 140px solid grey;
+	border-right: 80px solid transparent;
+}
+.triangle-1{
+	bottom: -47px;
+}
+.triangle-2{
+	transform: rotate(180deg);
+	top: -47px;
+}

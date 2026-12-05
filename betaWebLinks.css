@@ -1,0 +1,102 @@
+.linkContainer{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(45deg, black, red, black);
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+}
+a{
+    text-decoration: none;
+    font-size: 40px;
+    color: whitesmoke;
+}
+.hobbitFallsContainer{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+    .hobbitfallsImg{
+        width: 400px;
+        height: 180px;
+        margin-top: 40px;
+        position: absolute;
+        animation: fade-in 1.5s;
+        /* filter: contrast(10%); */
+    }
+    .hobbitFallsLink{
+        z-index: 1;
+        color: white;
+        border-radius: 60%;
+        padding: 15px;
+        padding-inline: 30px;
+        margin-top: 40px;
+        background-color: green;
+        transition-duration: 0.6s;
+        font-size: 30px;
+        animation: fade-in 2.5s;
+
+    }
+    .hobbitFallsLink:hover{
+        color: green;
+        background-color: white;
+        transition-duration: 0.6s;
+    }
+.spaceContainer{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+    .spaceImg{
+        width: 400px;
+        height: 180px;
+        margin-bottom: 40px;
+        position: absolute;
+        animation: fade-in 1.5s;
+
+    }
+    .spaceLink{
+        z-index: 1;
+        color: white;
+        border-radius: 60%;
+        margin-bottom: 40px;
+        padding-inline: 40px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        background-color: rgb(1, 1, 69);
+        transition-duration: 0.6s;
+        font-size: 30px;
+        animation: fade-in 2.5s;
+
+    }
+    .spaceLink:hover{
+        background-color: white;
+        color: rgb(1, 1, 69);
+        transition-duration: 0.6s;
+    }
+@media (min-width: 720px){
+    .hobbitfallsImg{width: 500px; height: 240px; padding-bottom: 25px;}
+    .spaceImg{width: 500px; height: 240px; padding-top: 25px;}
+    .hobbitFallsLink{font-size: 30px; padding-inline: 30px; padding-top: 20px; padding-bottom: 20px;}
+    .spaceLink{font-size: 30px; padding-inline: 50px; padding-top: 10px; padding-bottom: 10px; margin-top: 20px;}
+}
+@media (min-width: 1020px){
+    .linkContainer{display: flex; flex-direction: row; align-items: center; justify-content: center;}
+    .hobbitfallsImg{width: 450px; height: 230px; padding-bottom: 55px;}
+    .spaceImg{width: 450px; height: 230px; padding-top: 25px;}
+    .hobbitFallsLink{font-size: 40px; padding-inline: 30px; margin-bottom: 40px}
+    .spaceLink{font-size: 40px; padding-inline: 30px; margin-top: 30px;}
+
+}
+
+@keyframes fade-in{
+            0% {opacity: 0}
+            50% {opacity: 0}
+            100% {opacity: 1}
+        }

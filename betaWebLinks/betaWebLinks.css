@@ -1,0 +1,71 @@
+.linkContainer{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(45deg, black, red, black);
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+a{
+    text-decoration: none;
+    font-size: 40px;
+    color: whitesmoke;
+}
+.hobbitFallsContainer{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* border: 3px solid green; */
+}
+    .hobbitfallsImg{
+        width: 520px;
+        height: 230px;
+        position: absolute;
+        /* filter: contrast(10%); */
+    }
+    .hobbitFallsLink{
+        z-index: 1;
+        color: white;
+        border-radius: 60%;
+        padding: 20px;
+        background-color: green;
+        transition-duration: 0.6s;
+    }
+    .hobbitFallsLink:hover{
+        color: green;
+        background-color: white;
+        transition-duration: 0.6s;
+    }
+.spaceContainer{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+    .spaceImg{
+        width: 520px;
+        height: 230px;
+        position: absolute;
+    }
+    .spaceLink{
+        z-index: 1;
+        color: white;
+        border-radius: 60%;
+        padding-inline: 50px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        background-color: rgb(1, 1, 69);
+        transition-duration: 0.6s;
+    }
+    .spaceLink:hover{
+        background-color: white;
+        color: rgb(1, 1, 69);
+        transition-duration: 0.6s;
+    }

@@ -1,0 +1,57 @@
+html, body{
+	margin: 0;
+	padding: 0;
+}
+.basic_star_fullscreen{
+	width: 100%;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.basic_star_portrait{
+	width: 400px;
+	height: 300px;
+	border: 3px solid blue;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.basic_star{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: absolute;
+}
+.point{
+	position: absolute;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-left: 40px solid transparent;
+	border-bottom: 130px solid blue;
+	border-right: 40px solid transparent;
+}
+.point1{
+	bottom: 0px;
+}
+.point2{
+	transform: rotate(72deg);
+	left: 21px;
+	top: -90px;
+}
+.point3{
+	transform: rotate(144deg);
+	top: -16px;
+	left: 0px;
+}
+.point4{
+	transform: rotate(216deg);
+	top: -16px;
+	right: 0px;
+}
+.point5{
+	transform: rotate(288deg);
+	right: 21px;
+	top: -90px;
+}

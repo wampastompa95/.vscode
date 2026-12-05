@@ -1,0 +1,61 @@
+body{
+    background-color: rgb(185, 185, 185);
+    height: 100%;
+}
+.resume{
+    width: 100%;
+    height: 100%;
+    top: 0%;
+    left: 0%;
+    position: absolute;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    resize: both;
+    /* border: 2px solid red; */
+}
+.title{
+    /* border: 2px solid green; */
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    height: auto;
+    padding-top: 40px;
+}
+.info{
+    display: block;
+    font-size: 15px;
+    /* padding-inline: 10%; */
+    /* border: 2px solid blue; */
+}
+.blue{
+    color: blue;
+}
+h2{
+    /* border: 2px solid brown; */
+    text-align: center;
+}
+b, ul{
+    /* border: 2px solid orange; */
+    padding-left: 10%;
+}
+b{
+    text-decoration-line: underline;
+}
+.skills, .workex, .education, .ref{
+    margin-inline: 20px;
+    padding-inline: 10px;
+    display: flex;
+    flex-direction: column;
+    /* border: 2px solid pink; */
+}
+.skills{
+    padding-top: 30px;
+}
+.ref{
+    padding-bottom: 80px;
+}
+li, ol{
+    margin-block: 12px;
+    margin-left: 30px;
+}

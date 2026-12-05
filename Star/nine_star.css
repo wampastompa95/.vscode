@@ -1,0 +1,76 @@
+html, body{
+	margin: 0;
+	padding: 0;
+}
+.nine_star_fullscreen{
+	width: 100%;
+	height: 100vh;
+	position: absolute;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.nine_star_portrait{
+	width: 400px;
+	height: 300px;
+	border: 3px solid blue;
+	position: absolute;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.nine_star{
+	width: 100%;
+	aspect-ratio: 1;
+	position: absolute;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.triangle{
+	position: absolute;
+	margin-bottom: 70px;
+	border-bottom: 90px solid grey;
+	border-left: 35px solid transparent;
+	border-right: 35px solid transparent;
+}
+.tri2{
+	transform: rotate(40deg);
+	margin-left: 55px;
+	margin-top: 20px;
+}
+.tri3{
+	transform: rotate(80deg);
+	margin-left: 84px;
+	margin-top: 70px;
+}
+.tri4{
+	transform: rotate(120deg);
+	margin-left: 73px;
+	margin-top: 126px;
+}
+.tri5{
+	transform: rotate(160deg);
+	margin-left: 30px;
+	margin-top: 160px;
+}
+.tri6{
+	transform: rotate(200deg);
+	margin-right: 28px;
+	margin-top: 160px;
+}
+.tri7{
+	transform: rotate(240deg);
+	margin-right: 72px;
+	margin-top: 123px;
+}
+.tri8{
+	transform: rotate(280deg);
+	margin-right: 81px;
+	margin-top: 67px;
+}
+.tri9{
+	transform: rotate(320deg);
+	margin-right: 54px;
+	margin-top: 20px;
+}

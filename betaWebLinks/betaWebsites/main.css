@@ -1,0 +1,612 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+html, body{
+	width: 100%;
+	height: 100%;
+/*	background: linear-gradient(45deg, rgba(0, 100, 200, 1.0), rgba(0, 200, 100, 1.0));*/
+}
+
+h1, h2, h3, p, a{
+	color: whitesmoke;
+}
+
+input{
+	color: white;
+	background-color: transparent;
+	border: 1px solid white;
+	border-radius: 20px;
+	text-align: center;
+}
+textarea{
+	color: white;
+	background-color: transparent;
+	border: 1px solid white;
+	border-radius: 20px;
+	padding: 10px;
+}
+
+/*intro*/
+.intro{
+	width: 100%;
+	height: 80%;
+	position: relative;
+	overflow: hidden;
+	display: inline-flex;
+	align-content: center;
+	justify-content: center;
+	background: linear-gradient(75deg, rgba(100, 225, 225, 1.0), black);
+	border-bottom: 5px solid white;
+}
+.roundport-container{
+	width: 50%;
+	height: 100%;
+	display: inline-flex;
+	justify-content: center;
+	padding-top: 50px;
+}
+.roundport{
+	background-image: url("evan.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position-x: 70%;
+	background-position-y: 30%;
+	width: 300px;
+	height: 300px;
+	margin-left: 50px;
+	margin-top: 10px;
+	border: 5px solid white;
+	border-radius: 50%;
+}
+.intro-paragraph{
+	width: 50%;
+	padding-top: 130px;
+	padding-left: 10px;
+	font-size: 16px;
+	margin-right: 20px;
+	font-size: 80%;
+}
+
+/*myres*/
+.myres{
+	width: 100%;
+	height: 80%;
+	overflow: hidden;
+	display: inline-flex;
+	background: linear-gradient(45deg, rgba(0, 100, 200, 1.0), black);
+	border-bottom: 5px solid white;
+}
+.res-paragraph{
+	width: 50%;
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	justify-content: center;
+	padding-left: 50px;
+	font-size: 80%;
+}
+.res-portrait{
+	width: 50%;
+	height: 100%;
+	display: flex;
+	align-content: center;
+	justify-content: center;
+	padding-right: 50px;
+}
+.res-link{
+	color: white;
+}
+.resume{
+	width: 300px;
+	height: 380px;
+	margin-top: 30px;
+}
+
+/*myproj*/
+.myproj{
+	width: 100%;
+	height: 80%;
+	overflow: hidden;
+	font-size: 90%;
+	display: inline-flex;
+	flex-wrap: wrap;
+	background: linear-gradient(75deg, rgba(90, 5, 155, 1.0), black);
+	border-bottom: 5px solid white;
+
+}
+.myproj-title{
+	width: 100%;
+	height: 50px;
+	padding-top: 50px;
+	padding-bottom: 0px;
+	text-align: center;
+	font-size: 25px;
+}
+.myproj-subtitle{
+	width: 100%;
+	height: 30px;
+	text-align: center;
+	font-size: px;
+}
+.hobbitfalls-ss{
+	width: 50%;
+	height: 60%;
+	display: grid;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+}
+.hobbitfalls-pic{
+	width: 70%;
+	height: 70%;
+	position: relative;
+	border: 5px solid white;
+}
+.space-ss{
+	width: 50%;
+	height: 60%;
+	text-decoration: none;
+	display: grid;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+}
+.space-pic{
+	width: 70%;
+	height: 70%;
+	border: 5px solid white;
+}
+
+/*accomplish*/
+.accomplish{
+	width: 100%;
+	height: 80%;
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 60px;
+	background: linear-gradient(75deg, rgba(170, 50, 50, 1.0), black);
+	border-bottom: 5px solid white;
+}
+.accomplish-title{
+	width: 100%;
+	text-align: center;
+}
+.cert-section{
+	width: 100%;
+	flex-direction: row;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 80px;
+}
+.skills-cert{
+	position: relative;
+	width: 330px;
+	aspect-ratio: 0;
+	color: grey;
+	box-shadow: 0px 0px 0px 15px;
+}
+.associate-cert{
+	width: 343px;
+	color: grey;
+	aspect-ratio: 0;
+	box-shadow: 0px 0px 0px 15px;
+}
+
+/*aboutme*/
+.aboutme{
+	width: 100%;
+	height: 80%;
+	overflow: hidden;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+	background: linear-gradient(45deg, rgba(180, 20, 130, 1.0), black);
+	border-bottom: 5px solid white;
+
+}
+.aboutme-title-subtitle{
+	width: 600px;
+	text-align: center;
+	font-size: 14px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	padding-left: 30px;
+	padding-right: 30px;
+}
+.aboutme-qanda{
+	width: 80%;
+	font-size: 70%;
+	text-align: left;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding-bottom: 30px;
+	padding-left: 20px;
+	padding-right: 30px;
+}
+
+/*contactme*/
+.contactme{
+	width: 100%;
+	height: 80%;
+	overflow: hidden;
+	display: flex;
+	color: white;
+	background: linear-gradient(45deg, rgba(50, 150, 50, 1.0), black);
+		border-bottom: 5px solid white;
+
+}
+.contactme-title{
+	width: 100%;
+	height: 100%;
+	row-gap: 20px;
+	font-size: 14px;
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+.contactme-form{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	row-gap: 30px;
+	text-align: center;
+}
+.contactme-grid{
+	width: 90%;
+	height: 100%;
+	gap: 10px;
+	margin-top: 20px;
+	margin-left: 20px;
+	display: grid;
+	align-items: center;
+	grid-template-columns: repeat(4, 1fr);
+}
+.contactme-form-sheet{
+	padding-inline: 20px;
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	justify-content: center;
+}
+.contactme-hard-sheet{
+	width: 100%;
+	border: 2px solid white;
+	margin-top: 10px;
+	padding-bottom: 15px;
+	border-radius: 50px;
+}
+.grid-span-3{
+	display: flex;
+	flex-direction: column;
+	grid-column-start: span 3;
+}
+.button{
+	width: 100px;
+	border: 3px solid white;
+	border-radius: 20px;
+	background-color: transparent;
+	color: white;
+	padding-inline: 15px;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	margin-top: 10px;
+	margin-left: 15px;
+	font-size: 18px;
+	transition: 300ms ease-in-out;
+}
+.button:hover{
+	cursor: pointer;
+	color: rgba(200, 50, 50, 1.0);
+	background-color: white;
+	transition: 300ms ease-in-out;
+}
+.contactme-submit{
+	width: 90px;
+	height: 30px;
+	background-color: transparent;
+	color: white;
+	font-size: 20px;
+	transform: scaleX(1);
+	transition: 300ms ease-in-out;
+	border: 2px solid white;
+}
+.contactme-submit:hover{
+	background-color: white;
+	color: rgba(200, 50, 50, 1.0);
+	transform: scaleX(1.0);
+	cursor: pointer;
+}
+
+/*footer*/
+.footer{
+	width: 100%;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	position: fixed;
+	background-color: black;
+	color: white;
+	bottom: 0px;
+	left: 0px;
+	text-align: center;
+	border-bottom: 5px solid white;
+}
+
+/*submitted-page*/
+.submitted-page{
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+	background: linear-gradient(45deg, rgba(50, 150, 50, 1.0), black);
+}
+.message{
+	width: 30%;
+	background-color: transparent;
+	color: white;
+	text-align: center;
+}
+.submit-pic{
+	width: 200px;
+	aspect-ratio: 0;
+	border-radius: 50%;
+}
+
+@media(max-width: 1100px){
+	.space-pic{
+		width: 80%;
+		height: 80%;
+	}
+	.hobbitfalls-pic{
+		width: 80%;
+		height: 80%;
+	}
+}
+@media(max-width: 970px) {
+	.skills-cert{
+		width: 300px;
+		aspect-ratio: 0;
+	}
+	.associate-cert{
+		width: 313px;
+		aspect-ratio: 0;
+	}
+	.contactme{
+		flex-direction: column;
+		font-size: 80%;
+	}
+	.contactme-form{
+		width: 100%;
+		height: 30%;
+	}
+	.contactme-form-sheet{
+		margin-top: 130px;
+	}
+	.button{
+		margin-top: 20px;
+	}
+	.aboutme-qanda{
+		font-size: 70%;		
+	}
+}
+@media(max-width: 890px) {
+	.space-pic{
+		width: 90%;
+		height: 90%;
+	}
+	.hobbitfalls-pic{
+		width: 90%;
+		height: 90%;
+	}
+	.myproj-title{
+		padding-top: 50px;
+	}
+	.myproj-subtitle{
+		padding-left: 70px;
+		padding-right: 70px;
+		padding-: 30px;
+	}
+	.aboutme-qanda{
+		font-size: 60%;
+	}
+}
+@media(max-width: 805px) {
+	.skills-cert{
+		width: 250px;
+		aspect-ratio: 0;
+		box-shadow: 0px 0px 0px 10px;
+	}
+	.associate-cert{
+		width: 263px;
+		aspect-ratio: 0;
+		box-shadow: 0px 0px 0px 10px;
+	}
+	.intro{
+		display: inline-block;
+	}
+	.roundport-container{
+		position: absolute;
+		width: 100%;
+	}
+	.roundport{
+		width: 150px;
+		height: 150px;
+		margin-top: -20px;
+	}
+	.intro-paragraph{
+		width: 70%;
+		padding: 0;
+		position: absolute;
+		text-align: center;
+		margin-top: 200px;
+		margin-left: 16%;
+		padding-left: 10px;
+		padding-right: 10px;
+		font-size: 14px;
+	}
+	.contactme-title{
+		font-size: 12px;
+	}
+	.contactme-form{
+		font-size: 90%;
+		width: 100%;
+		height: 100%;
+		margin-top: -30px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	.contactme-form-sheet{
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		padding-inline: 30px;
+		margin-top: 20px;
+	}
+	.contactme-hard-sheet{
+		width: 100%;
+		border: transparent;
+	}
+}
+@media(max-width: 720px) {
+	.skills-cert{
+		width: 170px;
+		aspect-ratio: 0;
+		box-shadow: 0px 0px 0px 10px;
+	}
+	.associate-cert{
+		width: 182px;
+		aspect-ratio: 0;
+		box-shadow: 0px 0px 0px 10px;
+	}
+	.cert-section{
+		flex-direction: row;
+		gap: 40px;
+	}
+	.accomplish{
+		gap: 40px;
+	}
+	.space-pic{
+		width: 80%;
+		height: 80%;
+	}
+	.hobbitfalls-pic{
+		width: 80%;
+		height: 80%;
+	}
+	.myproj-subtitle{
+		padding-left: 100px;
+		padding-right: 100px;
+	}
+}
+@media(max-width: 650px){
+	.res-paragraph{
+		padding-left: 50px;
+		padding-right: 50px;
+		font-size: 80%;
+	}
+	.resume{
+		width: 250px;
+		height: 320px;
+		margin-top: 40px;
+		padding-left: 30px;
+	}
+	.aboutme-qanda{
+		padding-top: 10px;
+	}
+	.aboutme-title-subtitle{
+		font-size: 70%;
+		padding-left: 5px;
+		padding-right: 5px;
+	}
+}
+@media(max-width: 630px){
+	.hobbitfalls-pic{
+		width: 260px;
+		height: 100px;
+		position: relative;
+	}
+	.space-pic{
+		width: 260px;
+		height: 100px;
+	}
+	.hobbitfalls-ss{
+		width: 100%;
+		height: 30%;
+	}
+	.space-ss{
+		width: 100%;
+		height: 30%;
+		column-gap: 55px;
+		position: relative;
+	}
+	.myproj{
+		font-size: 80%;
+	}
+	.myproj-title{
+		padding-top: 20px;
+		padding-bottom: 0px;
+	}
+	.myproj-subtitle{
+		padding-left: 80px;
+		padding-right: 80px;
+		padding-bottom: 30px;
+		font-size: 17px;
+	}
+	.contactme-form{
+		padding-bottom: 30px;
+	}
+	.button{
+		margin-top: 7px;
+		margin-bottom: 25px;
+	}
+}
+@media(max-width: 600px){
+	.resume{
+		width: 220px;
+		height: 300px;
+		margin-top: 60px;
+	}
+	.contactme-title{
+		font-size: 80%;
+		margin-top: 20px;
+		margin-bottom: 20px;
+		gap: 10px;
+	}
+	.contactme-form-sheet{
+		font-size: 90%;
+		margin-top: 0px;
+	}
+	.contactme-hard-sheet{
+		border: transparent;
+	}
+	.contactme-form{
+		grid-template-columns: repeat(2, 1fr);
+	}
+	.aboutme-qanda{
+		font-size: 8px;
+		padding-top: 20px;
+	}
+	.button{
+		margin-top: 15px;
+	}
+}
+@media(max-width: 550px){
+	.resume{
+		width: 180px;
+		height: 260px;
+		margin-top: 80px;
+	}
+}

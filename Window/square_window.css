@@ -1,0 +1,133 @@
+html,body{
+	margin: 0;
+	padding: 0;
+}
+.square_window_fullscreen{
+	width: 100%;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.square_window_portrait{
+	width: 400px;
+	height: 300px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.square_window_left{
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	border: 5px solid black;
+	background-color: white;
+	transform: skewX(-15deg) rotate(-15deg);
+}
+.square_window{
+	display: grid;
+	position: relative;
+	grid-template-columns: repeat(2, 1fr);
+	border: 9px solid black;
+	background-color: white;
+	top: -19px;
+}
+.square_window_right{
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	border: 5px solid black;
+	background-color: white;
+	transform: skewX(15deg) rotate(15deg);
+}
+.tile{
+	width: 60px;
+	height: 120px;
+	border: 5px solid black;
+}
+#tileMiddle{
+	width: 480px;
+	height: 240px;
+}
+.flatWindowContainer{
+    width: 480px;
+    height: 240px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+	align-items: center;
+	justify-content: center;
+	margin-left: 20px;
+}
+.flatWindow1, .flatWindow2, .flatWindow3, .flatWindow4{
+    width: 100px;
+    height: 100px;
+}
+.flatWindow2, .flatWindow4{
+	position: relative;
+	top: 20px;
+}
+.flatWindow1, .flatWindow3{
+	position: relative;
+	bottom: 20px;
+}
+.windowTitle{
+	position: absolute;
+}
+.windowTitle1{
+	text-align: center;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+	#w, #i, #n, #d, #o, #w1, 
+	#d1, #e, #s, #i1, #g, #n1 {
+		position: relative;
+	}
+		#w{
+			top: -33px;
+			left: 59px;
+			}
+		#i{
+			top: -11px;
+			left: 131px;
+		}
+		#n{
+			top: -11px;
+			left: 154px;
+		}
+		#d{
+			top: -33px;
+			left: 217px;
+		}
+		#o{
+			top: -33px;
+			left: 237px;
+		}
+		#w1{
+			top: -11px;
+			left: 293px;
+		}
+
+		#d1{
+			top: 7px;
+			right: 62px;
+		}
+		#e{
+			top: 30px;
+			left: 2px;
+
+		}
+		#s{
+			top: 30px;
+			left: 27px;
+		}
+		#i1{
+			top: 7px;
+			left: 94px;
+		}
+		#g{
+			top: 7px;
+			left: 124px;
+		}
+		#n1{
+			top: 30px;
+			left: 185px;
+		}

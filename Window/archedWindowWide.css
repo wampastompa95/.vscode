@@ -1,0 +1,115 @@
+.windowContainer{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.windowFrameTop{
+    width: 500px;
+    height: 250px;
+    border: 8px solid black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    top: -50px;
+}
+
+    .blackLine1{
+        transform: rotate(10deg);
+        position: absolute;
+    }
+    .blackLine2{
+        transform: rotate(40deg);
+        position: absolute;
+    }
+    .blackLine3{
+        transform: rotate(90deg);
+        position: absolute;
+    }
+    .blackLine4{
+        transform: rotate(140deg);
+        position: absolute;
+    }
+    .blackLine5{
+        transform: rotate(170deg);
+        position: absolute;
+    }
+    
+    .blackLine6{
+        transform: rotate(20deg);
+        position: absolute;
+    }
+    .blackLine7{
+        transform: rotate(90deg);
+        position: absolute;
+    }
+    .blackLine8{
+        transform: rotate(160deg);
+        position: absolute;
+    }
+    
+#blackLine{
+    width: 100%;
+    border: 2px solid black;
+    background-color: black;
+}
+.whiteCircle{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 100px;
+    border: 8px solid black;
+    border-radius: 50%;
+    background-color: white;
+    overflow: hidden;
+}
+.windowFrameBottom{
+    width: 500px;
+    height: 200px;
+    border: 8px solid black;
+    position: absolute;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    top: 230px;
+    background-color: white;
+}
+.windowDoorLeft{
+    width: 120px;
+    height: 230px;
+    position: relative;
+    border: 8px solid black;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    top: 10px;
+    left: -136px;
+    transform: skew(-30deg) rotate(-30deg);
+}
+
+    .frame{
+        width: 100%;
+        height: 100%;
+        position: relative;
+        border: 2px solid black;
+        top: -2px;
+        left: -2px;
+    }
+
+.windowDoorRight{
+    width: 120px;
+    height: 230px;
+    position: relative;
+    border: 8px solid black;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    position: relative;
+    top: 10px;
+    left: 250px;
+    transform: skew(30deg) rotate(30deg);
+}

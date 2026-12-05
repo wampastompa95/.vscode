@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<title>Any Questions or Comments?</title>
+</head>
+
+<body>
+	<header>
+
+		<div class="title">
+			<a href="hobbit-falls-index.html" class="index-link">
+				<img src="img/left_foot.png" class="left-foot">
+				<span class="title-text">Hobbit Falls</span>
+				<img src="img/foot.png" class="right-foot">
+			</a>
+		</div>
+
+		<nav class="navbar">
+			<ul>
+				<li><a href="home.html">Home</a></li>
+				<li><a href="location.html">Location</a></li>
+				<li><a href="aboutus.html">About Us</a></li>
+				<li><a href="#" class="active">Q@C</a></li>
+			</ul>
+		</nav>
+
+	</header>
+
+	<label for="hamburger" class="hamburger-design">
+		<div for="hamburger" class="hamburger-icon"></div>
+		<div for="hamburger" class="hamburger-icon-top"></div>
+		<div for="hamburger" class="hamburger-icon-bottom"></div>
+	</label>
+
+	<input type="checkbox" class="hamburger" id="hamburger">
+
+	<nav class="navbar-1">
+		<ul>
+			<li><a href="home.html">Home</a></li>
+			<li><a href="location.html">Location</a></li>
+			<li><a href="aboutus.html">About Us</a></li>
+			<li><a href="#" class="active">Q@C</a></li>
+		</ul>
+	</nav>
+	<content class="content">
+		<div class="qandc-document">
+			<h2 class="qandc-title">Questions and Comments</h2>
+			<p class="qandc-subtitle">If you have a question, please submit your first name, your last name, your email address, and what you wish to ask.</p>
+			<form action="www.example.com/login.php" class="qandc-inputs">
+				<div class="qandc-firstandlast">
+					<div class="first-name">
+						<label>First Name:</label>
+						<input type="text" name="first-name" size="20" maxlength="20" placeholder="Your First Name Is...">
+					</div>
+						<br/>
+					<div class="last-name">
+						<label>Last Name:</label>
+						<input type="text" name="last-name" size="20" maxlength="20" placeholder="Your Last Name Is...">
+					</div>
+						<br/>
+				</div>
+				<label>Email:</label>
+				<input type="email" name="email" size="30" maxlength="20" placeholder="Your Email Address Is..."><br/>
+				<div class="qandc-text-and-submit">
+					<textarea name="comments" cols="30" rows="5" placeholder="Enter your questions and/or comments here..."></textarea>
+					<button class="submit-button" name="submit">Submit</button>
+				</div>
+			</form>
+			
+		</div>
+	</content>
+</body>
+</html>
